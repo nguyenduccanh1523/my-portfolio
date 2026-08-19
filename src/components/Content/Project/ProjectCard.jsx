@@ -1,22 +1,2 @@
-import React from "react";
-
-const ProjectCard = ({ image, title, onClick }) => {
-  return (
-    <div onClick={onClick} className="cursor-pointer">
-      <div className="group transition-transform transform hover:-translate-y-1 hover:scale-105">
-        {/* Wrapper khung có bo góc và overflow */}
-        <div className="relative rounded-lg overflow-hidden shadow-lg">
-          <img src={image} alt={title} className="w-full h-60 object-cover" />
-          {/* Overlay title khi hover */}
-          <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-            <span className="text-white text-lg font-bold drop-shadow-lg">
-              {title}
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default ProjectCard;
+import { HiOutlineArrowUpRight } from 'react-icons/hi2';
+export default function ProjectCard({image,title,category,onClick}){return <button onClick={onClick} className="focusable group text-left"><div className="overflow-hidden rounded-2xl border border-white/10 bg-[#151c23]"><img src={image} alt={`Giao diện dự án ${title}`} className="h-64 w-full object-cover brightness-105 transition duration-700 ease-out group-hover:scale-105"/></div><div className="mt-4 flex items-start justify-between gap-3"><div><p className="font-mono text-[.62rem] uppercase tracking-wider text-[#18bff2]">{category}</p><h3 className="mt-2 text-xl font-medium leading-tight">{title}</h3></div><HiOutlineArrowUpRight className="mt-1 shrink-0 text-xl transition group-hover:rotate-45"/></div></button>}

@@ -1,3 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+:root { font-family: 'Outfit', sans-serif; color: #f4f7f9; background: #0d1319; font-synthesis: none; }
+html { scroll-behavior: smooth; background: #0d1319; }
+body { margin: 0; min-width: 320px; overflow-x: hidden; background: #0d1319; }
+* { scrollbar-width: thin; scrollbar-color: #18bff2 #0d1319; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-track { background: #0d1319; }
+*::-webkit-scrollbar-thumb { border: 2px solid #0d1319; border-radius: 999px; background: #18bff2; }
+*::-webkit-scrollbar-thumb:hover { background: #5bd5f8; }
+button, a, input, textarea { font: inherit; }
+::selection { color: #071018; background: #18bff2; }
+.font-mono { font-family: 'DM Mono', monospace; }
+.noise { position: fixed; inset: 0; z-index: 60; pointer-events: none; opacity: .035; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E"); }
+.section-shell { width: min(100% - 2rem, 88rem); margin-inline: auto; }
+.eyebrow { font: 500 .7rem/1 'DM Mono', monospace; letter-spacing: .18em; text-transform: uppercase; color: #91a0ac; }
+.display { letter-spacing: -.055em; line-height: .94; text-wrap: balance; }
+.card-surface { background: #151c23; border: 1px solid rgba(255,255,255,.09); box-shadow: inset 0 1px rgba(255,255,255,.05); }
+.focusable:focus-visible { outline: 2px solid #18bff2; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
