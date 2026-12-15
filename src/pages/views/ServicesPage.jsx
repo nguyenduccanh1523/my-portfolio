@@ -6,7 +6,7 @@ import Header from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer';
 import FloatingContact from '../../components/FloatingContact';
 import BusinessAutomation from '../../components/Content/Service/BusinessAutomation';
-const ZALO = 'https://zalo.me/0876761911';
+const ZALO = 'https://zalo.me/0945553908';
 
 export default function ServicesPage() {
   const { i18n } = useTranslation();
