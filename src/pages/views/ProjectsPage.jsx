@@ -47,7 +47,7 @@ export default function ProjectsPage() {
       <h2 className="display max-w-4xl text-5xl font-medium md:text-7xl">{vi ? 'Các dự án trong tương lai.' : 'Future projects.'}</h2>
       <div className="mt-14 grid gap-4 md:grid-cols-3">
         {future.map((item, index) => <article key={item[0]} className="group relative min-h-[30rem] overflow-hidden rounded-2xl border border-white/10">
-          <img src={images[index]} alt={item[0]} className="absolute inset-0 h-full w-full object-cover brightness-105 transition duration-700 group-hover:scale-105" />
+          <img src={images[index]} alt={item[0]} loading="lazy" className="absolute inset-0 h-full w-full object-contain p-3 brightness-105 transition duration-700 group-hover:scale-[1.02]" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#071018] via-transparent to-transparent" />
           <div className="absolute inset-x-0 bottom-0 p-7"><h3 className="text-2xl font-medium">{item[0]}</h3><p className="mt-2 text-[#c2ccd3]">{item[1]}</p></div>
         </article>)}

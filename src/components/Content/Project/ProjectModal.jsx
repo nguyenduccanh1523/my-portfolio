@@ -23,11 +23,13 @@ const ProjectModal = ({ visible, onClose, project }) => {
       bodyStyle={{ padding: 0 }}
     >
       <div className="bg-white dark:bg-gray-900 rounded-xl overflow-hidden">
-        <img
-          src={project.image}
-          alt={project.title}
-          className="w-full h-56 object-cover mb-4 rounded-t-xl"
-        />
+        <div className="flex h-64 items-center justify-center bg-[#0a1118] px-4 py-3">
+          <img
+            src={project.image}
+            alt={project.title}
+            className="h-full w-full object-contain rounded-lg"
+          />
+        </div>
         <div className="p-6">
           <h3 className="text-xl font-bold text-blue-700 dark:text-blue-300 mb-2">
             {project.title}

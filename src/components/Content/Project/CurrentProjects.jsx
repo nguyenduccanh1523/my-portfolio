@@ -39,7 +39,7 @@ export default function CurrentProjects() {
     <div className="mt-16 grid gap-5 lg:grid-cols-2">
       {projects.map((project, index) => <article key={project.name} className="group overflow-hidden rounded-2xl border border-white/10 bg-[#151c23]">
         <div className="relative aspect-[16/9] overflow-hidden border-b border-white/10 bg-[#091016]">
-          <img src={project.image} alt={`${project.name} interface preview`} className="h-full w-full object-cover object-top transition duration-700 ease-out group-hover:scale-[1.025]" />
+          <img src={project.image} alt={`${project.name} interface preview`} loading="lazy" className="h-full w-full object-contain p-2 transition duration-700 ease-out group-hover:scale-[1.015]" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0d1319]/70 via-transparent to-transparent" />
           <span className="absolute left-5 top-5 rounded-full border border-white/15 bg-[#071018]/75 px-3 py-1.5 font-mono text-[.62rem] uppercase tracking-wider text-white backdrop-blur-md">{project.status}</span>
         </div>
